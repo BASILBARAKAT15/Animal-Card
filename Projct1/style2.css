@@ -1,0 +1,76 @@
+body {
+         background-color: azure;
+        font-family: Arial, sans-serif;
+        background-color: azure;
+        padding: 20px;
+    }
+
+
+.tital{
+    flex-wrap: wrap;
+    font-family: "Brush script MT",cursive ;
+    color: goldenrod;
+    font-size: 2em;
+    width: 250px;
+   text-align: center; 
+   border: 3px solid black;
+   padding: 1px;
+   margin: 10px auto;
+}
+
+
+      
+    
+
+
+    .card {
+        flex-wrap: wrap;
+        width: 340px; 
+        border: 1px solid #ccc;
+        background-color: #fff;
+        margin: auto;
+       
+    }
+    .card h2 {
+       
+         font-family: "Noto Sans JP", sans-serif;
+         color: darkblue;
+        font-size: 1.4rem;
+        margin: 15px;
+        font-weight: bold;
+    }
+    .card img {
+        width: 300px;
+        display: block;
+        margin: 0 auto 15px auto;
+    }
+    .instraction-fact {
+        border: 1px solid #ccc;
+        padding: 20px;
+        margin: 0 15px 15px 15px;
+    }
+    .fact {
+         padding: 2px;
+         font: italic small-caps bold 20px "Times New Roman";
+        margin-bottom: 10px;
+    }
+    ul {
+        list-style-type: none; 
+        padding: 0;
+        margin: 0;
+    }
+    ul li {
+        margin: 5px 0;
+    }
+    ul li strong {
+          font: Habitant small-caps bold 20px "Timer New Roman";
+        font-weight: bold;
+    }
+
+    .animal-info-link {
+    color: darkmagenta;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    text-decoration: underline;
+
+    }
